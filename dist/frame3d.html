@@ -6,12 +6,21 @@
     <title>Island, the diorama</title>
     <style>
       html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none}
-      canvas{display:block;width:100vw;height:100vh}
-      #note{position:fixed;left:2vmin;bottom:2vmin;font:1.7vmin/1.4 ui-monospace,Menlo,monospace;color:rgba(255,255,255,.6);letter-spacing:.04em;pointer-events:none;white-space:pre-line;text-shadow:0 0 .4vmin rgba(0,0,0,.6)}
+      canvas{display:block;position:fixed;inset:0;width:100vw;height:100vh}
+      body.photos #world{visibility:hidden}
+      .photo{opacity:0;transition:opacity 3s ease}
+      .photo.on{opacity:1}
+      #note{position:fixed;left:2vmin;bottom:2vmin;font:1.6vmin/1.4 ui-monospace,Menlo,monospace;color:rgba(255,255,255,.6);letter-spacing:.04em;pointer-events:none;text-shadow:0 0 .4vmin rgba(0,0,0,.6)}
+      #caption{position:fixed;left:4vmin;top:4vmin;max-width:60vw;color:#f6f1e6;pointer-events:none;opacity:0;transition:opacity 2.5s ease;text-shadow:0 .15vmin .8vmin rgba(0,0,0,.55);font-family:Georgia,'Times New Roman',serif}
+      #caption b{display:block;font-weight:400;font-size:3.4vmin;line-height:1.2}
+      #caption i{display:block;margin-top:.8vmin;font-size:2vmin;opacity:.8}
     </style>
   </head>
   <body>
+    <canvas class="photo"></canvas>
+    <canvas class="photo"></canvas>
     <canvas id="world"></canvas>
+    <div id="caption"><b></b><i></i></div>
     <div id="note">The island is waking up…</div>
     <script type="module" src="frame3d.js"></script>
   </body>

@@ -23,3 +23,7 @@ https://claude.ai/artifact/SiFKyyUgYtuReWmqc7kMjM
 | 15 | Build beside, not over. A changed world (the 10,000 km2 highland world) is built behind a switch next to the working one, which stays the default and live until the new one passes every check. | tests/world-works.test.mjs runs every world in its list |
 | 16 | The whole world works. Every save: each world runs 5 years on two islands with no crash, people alive and having children, food and water books balanced, under 60 s an island-year, and the page code parsing. | tests/world-works.test.mjs (blocks the save) |
 | 17 | Time-box each layer. Three saves per layer; if the physics cannot match its real-world checks in that time, use measured data as the input (still rule 3) and record why. The physics stays in the code to improve later. | Process; docs/THEORY-CHECK.md records each save against the box |
+
+Note (28 Nov, Robert): the whole-world check's speed limit (a minute per island-year) is set against the reference
+machine and scaled by the speed of the machine it runs on (a fixed yardstick run, tests/world-works.test.mjs), so a
+slower machine gets more time and slower code still fails.

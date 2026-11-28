@@ -928,3 +928,14 @@ unchanged). Catching up grows about 3-4 s per world year since the start; saved 
   from its lowest land as sea level and drawn 3 times steeper; trees where the map has woodland (four a square)
   and now and then on the grass; people, trees and fires at model size, far larger than true; the world's sun
   casts the shadows. The frames' world loop now lives in frame-world.js (FW5); frame.js keeps its own copy for now.
+- 28 Nov: the observer (observer.js) and the day's moment (frame-day.js, tools/day-moment.mjs), for a daily clip on
+  the frame. The observer only reads the world (OB1: a world watched hour by hour ends byte-for-byte the same). It
+  surfaces what the world already holds but never told: people's own memories (hurt by an animal, failed chases,
+  carcasses found, a firebrand carried from a grass fire, nights slept out, food refused), lightning grass fires,
+  and bands going hungry (adults' stores below 45%). Scores are a judgement for display, not a measurement. The
+  first month (seed 41) is quiet, as a band of 47 should be: no births or deaths yet (about 2 and 1 a year are
+  expected at that size), so most days' moments are ordinary life; quiet days fall back to a day-in-the-life scene.
+- 28 Nov: diorama work in progress, on the branch only (not live): the tour follows one person for three minutes
+  (Robert), camps with grass huts and a ringed fire, people seated round it, acacias, reeds, grass, water, depth
+  of field. Robert judged the hand-built look poor beside his reference (docs/art/diorama-target.jpg); kept for
+  its structure, the look to be decided (AI-painted scenes or real 3D models).
